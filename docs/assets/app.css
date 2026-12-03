@@ -13,10 +13,14 @@
     --color-amber-700: oklch(55.5% 0.163 48.998);
     --color-white: #fff;
     --spacing: 0.25rem;
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
     --color-bg-grey: #f5f5f5;
@@ -26,35 +30,73 @@
     --color-bg-header-blue: #233645;
     --color-bg-header-green: #24464d;
     --color-bg-header-white: #fdfcfc;
+    --color-icon-bg: #ebeaea;
     --color-text-white: #f4f4f5;
+    --color-bg-white: #ffffff;
     --color-button-blue: #020f61;
     --color-bg-image: #eae9e7;
+    --color-text-grey: #676262;
     --font-petrona: "Petrona", "Inter", ui-sans-serif, system-ui, sans-serif;
-    --spacing-2: clamp(0.5rem, 0.4489rem + 0.2273vw, 0.625rem);
+    --spacing-2: clamp(0.5rem, 0.4744rem + 0.1136vw, 0.5625rem);
     --spacing-3: clamp(
     0.75rem,
-    0.6989rem + 0.2273vw,
-    0.875rem
+    0.7116rem + 0.1705vw,
+    0.8438rem
   );
     --spacing-4: clamp(1rem, 0.9489rem + 0.2273vw, 1.125rem);
+    --spacing-5: clamp(
+    1.25rem,
+    1.1861rem + 0.2841vw,
+    1.4063rem
+  );
     --spacing-6: clamp(
     1.5rem,
     1.4233rem + 0.3409vw,
     1.6875rem
   );
+    --spacing-7: clamp(
+    1.75rem,
+    1.6605rem + 0.3977vw,
+    1.9688rem
+  );
     --spacing-8: clamp(2rem, 1.8977rem + 0.4545vw, 2.25rem);
+    --spacing-9: clamp(
+    2.25rem,
+    2.1349rem + 0.5114vw,
+    2.5313rem
+  );
     --spacing-10: clamp(
     2.5rem,
     2.3722rem + 0.5682vw,
     2.8125rem
   );
     --spacing-12: clamp(3rem, 2.8466rem + 0.6818vw, 3.375rem);
+    --spacing-13: clamp(
+    3.25rem,
+    3.0838rem + 0.7386vw,
+    3.6563rem
+  );
+    --spacing-14: clamp(
+    3.5rem,
+    3.321rem + 0.7955vw,
+    3.9375rem
+  );
     --spacing-16: clamp(4rem, 3.7955rem + 0.9091vw, 4.5rem);
     --spacing-20: clamp(5rem, 4.7443rem + 1.1364vw, 5.625rem);
+    --spacing-30: clamp(
+    7.5rem,
+    7.1165rem + 1.7045vw,
+    8.4375rem
+  );
     --spacing-36: clamp(
     9rem,
     8.5398rem + 2.0455vw,
     10.125rem
+  );
+    --spacing-40: clamp(
+    10rem,
+    9.4886rem + 2.2727vw,
+    11.25rem
   );
     --step-default: clamp(1rem, 0.9489rem + 0.2273vw, 1.125rem);
     --step-h3: clamp(1.2rem, 1.1156rem + 0.375vw, 1.4063rem);
@@ -211,6 +253,9 @@
   }
 }
 @layer utilities {
+  .mx-auto {
+    margin-inline: auto;
+  }
   .mt-2 {
     margin-top: var(--spacing-2);
   }
@@ -222,6 +267,18 @@
   }
   .mt-4 {
     margin-top: var(--spacing-4);
+  }
+  .mt-13 {
+    margin-top: var(--spacing-13);
+  }
+  .mt-auto {
+    margin-top: auto;
+  }
+  .mb-3 {
+    margin-bottom: var(--spacing-3);
+  }
+  .mb-10 {
+    margin-bottom: var(--spacing-10);
   }
   .mb-auto {
     margin-bottom: auto;
@@ -241,11 +298,41 @@
   .table {
     display: table;
   }
+  .h-13 {
+    height: var(--spacing-13);
+  }
   .h-20 {
     height: var(--spacing-20);
   }
   .min-h-screen {
     min-height: 100vh;
+  }
+  .w-13 {
+    width: var(--spacing-13);
+  }
+  .w-79 {
+    width: calc(var(--spacing) * 79);
+  }
+  .w-79\.5 {
+    width: calc(var(--spacing) * 79.5);
+  }
+  .w-80 {
+    width: calc(var(--spacing) * 80);
+  }
+  .w-80\.25 {
+    width: calc(var(--spacing) * 80.25);
+  }
+  .w-84 {
+    width: calc(var(--spacing) * 84);
+  }
+  .w-84\.5 {
+    width: calc(var(--spacing) * 84.5);
+  }
+  .w-118 {
+    width: calc(var(--spacing) * 118);
+  }
+  .w-160 {
+    width: calc(var(--spacing) * 160);
   }
   .w-full {
     width: 100%;
@@ -253,8 +340,17 @@
   .max-w-36 {
     max-width: var(--spacing-36);
   }
+  .min-w-\[320px\] {
+    min-width: 320px;
+  }
   .flex-1 {
     flex: 1;
+  }
+  .flex-shrink {
+    flex-shrink: 1;
+  }
+  .shrink {
+    flex-shrink: 1;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -262,8 +358,14 @@
   .resize {
     resize: both;
   }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
   .grid-cols-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .flex-col {
     flex-direction: column;
@@ -280,6 +382,9 @@
   .justify-center {
     justify-content: center;
   }
+  .justify-items-center {
+    justify-items: center;
+  }
   .gap-2 {
     gap: var(--spacing-2);
   }
@@ -292,14 +397,17 @@
   .gap-6 {
     gap: var(--spacing-6);
   }
+  .gap-7 {
+    gap: var(--spacing-7);
+  }
   .gap-8 {
     gap: var(--spacing-8);
   }
-  .gap-12 {
-    gap: var(--spacing-12);
+  .gap-9 {
+    gap: var(--spacing-9);
   }
   .gap-14 {
-    gap: calc(var(--spacing) * 14);
+    gap: var(--spacing-14);
   }
   .self-center {
     align-self: center;
@@ -313,15 +421,24 @@
   .rounded-2xl {
     border-radius: var(--radius-2xl);
   }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
   .rounded-full {
     border-radius: calc(infinity * 1px);
   }
   .rounded-lg {
     border-radius: var(--radius-lg);
   }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
+  }
+  .bg-\[\#f7f7f7\] {
+    background-color: #f7f7f7;
   }
   .bg-bg-grey {
     background-color: var(--color-bg-grey);
@@ -332,14 +449,23 @@
   .bg-bg-header-green {
     background-color: var(--color-bg-header-green);
   }
+  .bg-bg-white {
+    background-color: var(--color-bg-white);
+  }
   .bg-button-blue {
     background-color: var(--color-button-blue);
   }
   .bg-button-orange {
     background-color: var(--color-button-orange);
   }
+  .bg-icon-bg {
+    background-color: var(--color-icon-bg);
+  }
   .p-3 {
     padding: var(--spacing-3);
+  }
+  .p-4 {
+    padding: var(--spacing-4);
   }
   .p-6 {
     padding: var(--spacing-6);
@@ -351,7 +477,7 @@
     padding-inline: var(--spacing-2);
   }
   .px-5 {
-    padding-inline: calc(var(--spacing) * 5);
+    padding-inline: var(--spacing-5);
   }
   .px-5\.5 {
     padding-inline: calc(var(--spacing) * 5.5);
@@ -365,20 +491,24 @@
   .py-8 {
     padding-block: var(--spacing-8);
   }
+  .py-12 {
+    padding-block: var(--spacing-12);
+  }
   .text-center {
     text-align: center;
-  }
-  .text-left {
-    text-align: left;
-  }
-  .align-bottom {
-    vertical-align: bottom;
   }
   .font-petrona {
     font-family: var(--font-petrona);
   }
   .font-serif {
     font-family: var(--font-serif);
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-\[16px\] {
+    font-size: 16px;
   }
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
@@ -390,6 +520,9 @@
   }
   .text-bg-header-blue {
     color: var(--color-bg-header-blue);
+  }
+  .text-text-grey {
+    color: var(--color-text-grey);
   }
   .text-text-white {
     color: var(--color-text-white);
@@ -426,7 +559,7 @@
       margin-top: var(--spacing-3);
     }
     .md\:mt-14 {
-      margin-top: calc(var(--spacing) * 14);
+      margin-top: var(--spacing-14);
     }
     .md\:ml-6 {
       margin-left: var(--spacing-6);
@@ -446,8 +579,20 @@
     .md\:h-full {
       height: 100%;
     }
+    .md\:w-118 {
+      width: calc(var(--spacing) * 118);
+    }
+    .md\:w-160 {
+      width: calc(var(--spacing) * 160);
+    }
     .md\:max-w-40 {
-      max-width: calc(var(--spacing) * 40);
+      max-width: var(--spacing-40);
+    }
+    .md\:min-w-157 {
+      min-width: calc(var(--spacing) * 157);
+    }
+    .md\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
     .md\:flex-row {
       flex-direction: row;
@@ -458,11 +603,17 @@
     .md\:gap-8 {
       gap: var(--spacing-8);
     }
+    .md\:gap-9 {
+      gap: var(--spacing-9);
+    }
+    .md\:gap-10 {
+      gap: var(--spacing-10);
+    }
     .md\:gap-12 {
       gap: var(--spacing-12);
     }
     .md\:gap-30 {
-      gap: calc(var(--spacing) * 30);
+      gap: var(--spacing-30);
     }
     .md\:px-10 {
       padding-inline: var(--spacing-10);
@@ -516,6 +667,12 @@
     background-color: var(--color-bg-image);
     display: flex;
     flex-direction: column;
+  }
+  .mid {
+    font-size: 16px;
+  }
+  .small {
+    font-size: 12px;
   }
 }
 @property --tw-border-style {

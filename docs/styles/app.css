@@ -14,7 +14,9 @@
   --color-bg-header-blue: #233645;
   --color-bg-header-green: #24464d;
   --color-bg-header-white: #fdfcfc;
+  --color-icon-bg: #ebeaea;
   --color-text-white: #f4f4f5;
+  --color-bg-white: #ffffff;
   --color-button-blue: #020f61;
   --color-bg-image: #eae9e7;
   --color-text-grey: #676262;
@@ -24,39 +26,236 @@
 
   --font-serif: "Inter", ui-sans-serif, system-ui, sans-serif;
 
-  --spacing-2: clamp(0.5rem, 0.4489rem + 0.2273vw, 0.625rem); /* 8px to 10px */
+  --spacing-2: clamp(0.5rem, 0.4744rem + 0.1136vw, 0.5625rem); /* 8px to 9px */
   --spacing-3: clamp(
     0.75rem,
-    0.6989rem + 0.2273vw,
-    0.875rem
-  ); /* 12px to 14px */
+    0.7116rem + 0.1705vw,
+    0.8438rem
+  ); /* 12px to 13.5px */
   --spacing-4: clamp(1rem, 0.9489rem + 0.2273vw, 1.125rem); /* 16px to 18px */
+  --spacing-5: clamp(
+    1.25rem,
+    1.1861rem + 0.2841vw,
+    1.4063rem
+  ); /* 20px to 22.5px */
   --spacing-6: clamp(
     1.5rem,
     1.4233rem + 0.3409vw,
     1.6875rem
   ); /* 24px to 27px */
+  --spacing-7: clamp(
+    1.75rem,
+    1.6605rem + 0.3977vw,
+    1.9688rem
+  ); /* 28px to 31.5px */
   --spacing-8: clamp(2rem, 1.8977rem + 0.4545vw, 2.25rem); /* 32px to 36px */
+  --spacing-9: clamp(
+    2.25rem,
+    2.1349rem + 0.5114vw,
+    2.5313rem
+  ); /* 36px to 40.5px */
   --spacing-10: clamp(
     2.5rem,
     2.3722rem + 0.5682vw,
     2.8125rem
   ); /* 40px to 45px */
+  --spacing-11: clamp(
+    2.75rem,
+    2.6094rem + 0.625vw,
+    3.0938rem
+  ); /* 44px to 49.5px */
   --spacing-12: clamp(3rem, 2.8466rem + 0.6818vw, 3.375rem); /* 48px to 54px */
+  --spacing-13: clamp(
+    3.25rem,
+    3.0838rem + 0.7386vw,
+    3.6563rem
+  ); /* 52px to 58.5px */
+  --spacing-14: clamp(
+    3.5rem,
+    3.321rem + 0.7955vw,
+    3.9375rem
+  ); /* 56px to 63px */
+  --spacing-15: clamp(
+    3.75rem,
+    3.5582rem + 0.8523vw,
+    4.2188rem
+  ); /* 60px to 67.5px */
   --spacing-16: clamp(4rem, 3.7955rem + 0.9091vw, 4.5rem); /* 64px to 72px */
+  --spacing-17: clamp(
+    4.25rem,
+    4.0327rem + 0.9659vw,
+    4.7813rem
+  ); /* 68px to 76.5px */
+  --spacing-18: clamp(
+    4.5rem,
+    4.2699rem + 1.0227vw,
+    5.0625rem
+  ); /* 72px to 81px */
+  --spacing-19: clamp(
+    4.75rem,
+    4.5071rem + 1.0795vw,
+    5.3438rem
+  ); /* 76px to 85.5px */
   --spacing-20: clamp(5rem, 4.7443rem + 1.1364vw, 5.625rem); /* 80px to 90px */
+  --spacing-21: clamp(
+    5.25rem,
+    4.9815rem + 1.1932vw,
+    5.9063rem
+  ); /* 84px to 94.5px */
+  --spacing-22: clamp(5.5rem, 5.2188rem + 1.25vw, 6.1875rem); /* 88px to 99px */
+  --spacing-23: clamp(
+    5.75rem,
+    5.456rem + 1.3068vw,
+    6.4688rem
+  ); /* 92px to 103.5px */
   --spacing-24: clamp(6rem, 5.6932rem + 1.3636vw, 6.75rem); /* 96px to 108px */
+  --spacing-25: clamp(
+    6.25rem,
+    5.9304rem + 1.4205vw,
+    7.0313rem
+  ); /* 100px to 112.5px */
+  --spacing-26: clamp(
+    6.5rem,
+    6.1676rem + 1.4773vw,
+    7.3125rem
+  ); /* 104px to 117px */
+  --spacing-27: clamp(
+    6.75rem,
+    6.4048rem + 1.5341vw,
+    7.5938rem
+  ); /* 108px to 121.5px */
   --spacing-28: clamp(7rem, 6.642rem + 1.5909vw, 7.875rem); /* 112px to 126px */
+  --spacing-29: clamp(
+    7.25rem,
+    6.8793rem + 1.6477vw,
+    8.1563rem
+  ); /* 116px to 130.5px */
+  --spacing-30: clamp(
+    7.5rem,
+    7.1165rem + 1.7045vw,
+    8.4375rem
+  ); /* 120px to 135px */
+  --spacing-31: clamp(
+    7.75rem,
+    7.3537rem + 1.7614vw,
+    8.7188rem
+  ); /* 124px to 139.5px */
+  --spacing-32: clamp(8rem, 7.5909rem + 1.8182vw, 9rem); /* 128px to 144px */
+  --spacing-33: clamp(
+    8.25rem,
+    7.8281rem + 1.875vw,
+    9.2813rem
+  ); /* 132px to 148.5px */
+  --spacing-34: clamp(
+    8.5rem,
+    8.0653rem + 1.9318vw,
+    9.5625rem
+  ); /* 136px to 153px */
+  --spacing-35: clamp(
+    8.75rem,
+    8.3026rem + 1.9886vw,
+    9.8438rem
+  ); /* 140px to 157.5px */
   --spacing-36: clamp(
     9rem,
     8.5398rem + 2.0455vw,
     10.125rem
   ); /* 144px to 162px */
+  --spacing-37: clamp(
+    9.25rem,
+    8.777rem + 2.1023vw,
+    10.4063rem
+  ); /* 148px to 166.5px */
+  --spacing-38: clamp(
+    9.5rem,
+    9.0142rem + 2.1591vw,
+    10.6875rem
+  ); /* 152px to 171px */
+  --spacing-39: clamp(
+    9.75rem,
+    9.2514rem + 2.2159vw,
+    10.9688rem
+  ); /* 156px to 175.5px */
+  --spacing-40: clamp(
+    10rem,
+    9.4886rem + 2.2727vw,
+    11.25rem
+  ); /* 160px to 180px */
+  --spacing-41: clamp(
+    10.25rem,
+    9.7259rem + 2.3295vw,
+    11.5313rem
+  ); /* 164px to 184.5px */
+  --spacing-42: clamp(
+    10.5rem,
+    9.9631rem + 2.3864vw,
+    11.8125rem
+  ); /* 168px to 189px */
+  --spacing-43: clamp(
+    10.75rem,
+    10.2003rem + 2.4432vw,
+    12.0938rem
+  ); /* 172px to 193.5px */
   --spacing-44: clamp(
     11rem,
     10.4375rem + 2.5vw,
     12.375rem
   ); /* 176px to 198px */
+  --spacing-45: clamp(
+    11.25rem,
+    10.6747rem + 2.5568vw,
+    12.6563rem
+  ); /* 180px to 202.5px */
+  --spacing-46: clamp(
+    11.5rem,
+    10.9119rem + 2.6136vw,
+    12.9375rem
+  ); /* 184px to 207px */
+  --spacing-47: clamp(
+    11.75rem,
+    11.1491rem + 2.6705vw,
+    13.2188rem
+  ); /* 188px to 211.5px */
+  --spacing-48: clamp(
+    12rem,
+    11.3864rem + 2.7273vw,
+    13.5rem
+  ); /* 192px to 216px */
+  --spacing-49: clamp(
+    12.25rem,
+    11.6236rem + 2.7841vw,
+    13.7813rem
+  ); /* 196px to 220.5px */
+  --spacing-50: clamp(
+    12.5rem,
+    11.8608rem + 2.8409vw,
+    14.0625rem
+  ); /* 200px to 225px */
+  --spacing-51: clamp(
+    12.75rem,
+    12.098rem + 2.8977vw,
+    14.3438rem
+  ); /* 204px to 229.5px */
+  --spacing-52: clamp(
+    13rem,
+    12.3352rem + 2.9545vw,
+    14.625rem
+  ); /* 208px to 234px */
+  --spacing-53: clamp(
+    13.25rem,
+    12.5724rem + 3.0114vw,
+    14.9063rem
+  ); /* 212px to 238.5px */
+  --spacing-54: clamp(
+    13.5rem,
+    12.8097rem + 3.0682vw,
+    15.1875rem
+  ); /* 216px to 243px */
+  --spacing-55: clamp(
+    13.75rem,
+    13.0469rem + 3.125vw,
+    15.4688rem
+  ); /* 220px to 247.5px */
   --spacing-56: clamp(
     14rem,
     13.2841rem + 3.1818vw,
@@ -107,5 +306,11 @@
     background-color: var(--color-bg-image);
     display: flex;
     flex-direction: column;
+  }
+  .mid {
+    font-size: 16px;
+  }
+  .small {
+    font-size: 12px;
   }
 }
