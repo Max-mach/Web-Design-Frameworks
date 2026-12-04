@@ -107,14 +107,34 @@
             >
               <a
                 href=""
-                class="text-text-white bg-button-blue px-5.5 py-2 rounded-full"
+                class="text-text-white bg-bg-header-blue px-5.5 py-2 rounded-full"
                 >All</a
               >
-              <a href="" class="button-border">Living Room</a>
-              <a href="" class="button-border">Bedroom</a>
-              <a href="" class="button-border">Office</a>
-              <a href="" class="button-border hidden md:block">Washroom</a>
-              <a href="" class="button-border hidden md:block">Kitchen</a>
+              <a
+                href=""
+                class="button-border hover:bg-bt-green hover:text-text-white"
+                >Living Room</a
+              >
+              <a
+                href=""
+                class="button-border hover:bg-bt-green hover:text-text-white"
+                >Bedroom</a
+              >
+              <a
+                href=""
+                class="button-border hover:bg-bt-green hover:text-text-white"
+                >Office</a
+              >
+              <a
+                href=""
+                class="button-border hidden md:block hover:bg-bt-green hover:text-text-white"
+                >Washroom</a
+              >
+              <a
+                href=""
+                class="button-border hidden md:block hover:bg-bt-green hover:text-text-white"
+                >Kitchen</a
+              >
             </div>
             <div
               class="grid grid-cols-2 gap-4 mt-4 md:flex md:flex-row md:mt-3 md:gap-12"
@@ -149,66 +169,24 @@
       </section>
       <section class="w-full overflow-hidden bg-[#f7f7f7] py-12">
         <h2 class="mb-10">Discover Our Products</h2>
-        <div class="flex gap-9 md:gap-10 overflow-hidden">
+        <div
+          class="flex gap-4 slider overflow-x-auto scroll-smooth cursor-grab active:cursor-grabbing select-none p-4 scrollbar"
+        >
           <img
-            class="min-w-[320px] md:min-w-157 rounded-3xl shrink"
+            class="min-w-80 md:min-w-157 rounded-3xl shrink"
             src="./images/Products_one.jpg"
             alt="Products_one"
           />
           <img
-            class="min-w-[320px] md:min-w-157 rounded-3xl shrink"
+            class="min-w-80 md:min-w-157 rounded-3xl shrink"
             src="./images/Products_two.jpg"
             alt="Products_two"
           />
-        </div>
-        <div class="flex justify-center gap-7 mt-3">
-          <div>
-            <svg
-              width="19"
-              height="19"
-              viewBox="0 0 19 19"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <circle cx="9.5" cy="9.5" r="9.5" fill="#24464D" />
-            </svg>
-          </div>
-          <div>
-            <svg
-              width="19"
-              height="19"
-              viewBox="0 0 19 19"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <circle
-                cx="9.5"
-                cy="9.5"
-                r="8.5"
-                fill="#D9D9D9"
-                stroke-width="2"
-                stroke="black"
-              />
-            </svg>
-          </div>
-          <div>
-            <svg
-              width="19"
-              height="19"
-              viewBox="0 0 19 19"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <circle
-                cx="9.5"
-                cy="9.5"
-                r="8.5"
-                fill="#D9D9D9"
-                stroke-width="2"
-                stroke="black"
-              />
-            </svg>
-          </div>
+          <img
+            class="min-w-80 md:min-w-157 rounded-3xl shrink"
+            src="./images/image_three.jpg"
+            alt="Products_two"
+          />
         </div>
       </section>
       <section>
@@ -301,9 +279,89 @@
           </div>
         </div>
       </section>
+      <section
+        class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-22 justify-center max-lg:-mx-4 lg:-mx-16 md:pt-31.5 pb-3 md:pb-33.25 bg-sat-bg"
+      >
+        <img
+          src="./images/elena.jpg"
+          alt="Elena, Satisfied Morrow customer"
+          class="w-157 rounded-br-[49px] rounded-tr-[68px]"
+        />
+        <div class="max-lg:mx-4 md:ml-0">
+          <h2 class="flex flex-col">
+            <span class="text-8xl text-button-orange">“</span>
+            <span class="-mt-10"
+              >The Morrow “Crafted Comfort” bed— is the realization of a dream:
+              a true classic in which every thread is infused with warmth.</span
+            >
+          </h2>
+          <p class="mid mt-3.5">Elena, Satisfied Morrow customer</p>
+          <div class="mt-6 flex gap-4 md:gap-9">
+            <a
+              href=""
+              class="flex items-center justify-center py-3 px-2.5 bg-button-sat rounded-xl text-text-white"
+              >Discover Morrow</a
+            >
+            <a
+              href=""
+              class="flex items-center justify-center py-3 px-2.5 bg-button-orange rounded-xl text-text-white"
+              >Download App</a
+            >
+          </div>
+        </div>
+      </section>
+      <section
+        class="mt-4 md:mt-14 pt-9.25 md:pt-14.5 pb-7.75 md:pb-13.75 pl-4.75 md:pl-21.25 md:pr-17 bg-bg-header-blue rounded-3xl grid grid-cols-1 md:grid-cols-2 max-lg:-mx-4"
+      >
+        <div class="flex flex-col gap-5 md:block">
+          <p class="mid text-text-white">Available on IOS, Android & Desktop</p>
+          <h2 class="text-text-white">Ready to craft your space?</h2>
+          <p class="mid text-text-botom-grey">
+            Start building your first room board for free. Scan the QR code or
+            launch Morrow Web Studio in seconds.
+          </p>
+        </div>
+        <div class="flex items-center gap-4 md:justify-end mt-6 md:mt-0">
+          <a href="" class="px-5 py-3 bg-text-white rounded-3xl">App Store</a>
+          <a
+            href=""
+            class="px-5 py-3 border border-border-bt-blue rounded-3xl text-text-white"
+            >Google Play</a
+          >
+        </div>
+      </section>
+      <section class="mt-6 md:mt-28 grid grid-cols-2 md:grid-cols-3 gap-7.5">
+        <div>
+          <h2>Morrow</h2>
+          <p>
+            Discover sculptural furniture design to bring warmth and calm spaces
+          </p>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li>Design Philosophy</li>
+            <li>Sustainability & Craft</li>
+            <li>Architect & Trade Program</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support</h2>
+          <ul>
+            <li>Download iOS & Android</li>
+            <li>Delivery & Assembly</li>
+            <li>Order Fabric Swatches</li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <p class="text-text-grey justify-self-center mt-16.75">
+          © 2026 Morrow Furniture. All rights reserved.
+        </p>
+      </section>
     </main>
 
     <footer></footer>
-    <script src="./js/index.js"></script>
+    <script src="./js/animations.js"></script>
   </body>
 </html>

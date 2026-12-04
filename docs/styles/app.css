@@ -12,9 +12,14 @@
   --color-border-grey: #525252;
   --color-button-orange: #ff7300;
   --color-bg-header-blue: #233645;
+  --color-bt-green: #24464d;
+  --color-sat-bg: #d9d9d9;
+  --color-button-sat: #243646;
   --color-bg-header-green: #24464d;
   --color-bg-header-white: #fdfcfc;
   --color-icon-bg: #ebeaea;
+  --color-text-botom-grey: #cfcdcd;
+  --color-border-bt-blue: #6a7b9f;
   --color-text-white: #f4f4f5;
   --color-bg-white: #ffffff;
   --color-button-blue: #020f61;
@@ -312,5 +317,8 @@
   }
   .small {
     font-size: 12px;
+  }
+  .scrollbar {
+    scrollbar-width: none;
   }
 }
