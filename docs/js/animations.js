@@ -1,3 +1,4 @@
+import { initDropdowns } from "flowbite";
 const slider = document.getElementsByClassName("slider");
 let mouseP = false;
 let startX;
@@ -26,3 +27,4 @@ slider.addEventListener("mousemove", (index) => {
   const slide = (x - startX) * 1.5;
   slider.scrollLeft = scrollLeft - slide;
 });
+initDropdowns();

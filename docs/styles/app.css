@@ -14,6 +14,7 @@
   --color-bg-header-blue: #233645;
   --color-bt-green: #24464d;
   --color-sat-bg: #d9d9d9;
+  --color-svg-bg: #e0e0e0;
   --color-button-sat: #243646;
   --color-bg-header-green: #24464d;
   --color-bg-header-white: #fdfcfc;
@@ -303,7 +304,6 @@
     border-radius: 28px;
   }
   .image-orders {
-    /* w-42 rouned-sm bg-bg-image flex flex-col items-center justify-center */
     width: 171px;
     height: 165px;
     padding: var(--spacing-2);
@@ -318,7 +318,19 @@
   .small {
     font-size: 12px;
   }
+  .input-label {
+    font-size: 14px;
+  }
   .scrollbar {
     scrollbar-width: none;
   }
+}
+@utility input-set {
+  /* bg-bg-header-white py-3.5 pl-4 rounded-[5px] mid focus:outline-none focus:shadow-xl */
+  background-color: var(--color-bg-header-white);
+  padding: 8px 0;
+  padding-left: 14px;
+  border-radius: 5px;
+  font-size: 16px;
+  @apply focus:outline-none focus:shadow-xl;
 }
