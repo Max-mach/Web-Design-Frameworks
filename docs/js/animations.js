@@ -1,30 +1,36 @@
-import { initDropdowns } from "flowbite";
-const slider = document.getElementsByClassName("slider");
-let mouseP = false;
-let startX;
-let scrollLeft;
+const slider = document.querySelector(".slider");
 
-slider.addEventListener("mousedown", (index) => {
-  mouseP = true;
-  slider.classList.remove("scroll-smooth");
-  startX = index.pageX - slider.offsetLeft;
-  scrollLeft = slider.scrollLeft;
-});
+if (slider) {
+  let isDown = false;
 
-slider.addEventListener("mousedown", () => {
-  mouseP = false;
-});
+  slider.addEventListener("mousedown", () => {
+    isDown = true;
+    slider.classList.remove("scroll-smooth");
+  });
 
-slider.addEventListener("mouseup", () => {
-  mouseP = false;
-  slider.classList.add("scroll-smooth");
-});
+  slider.addEventListener("mouseup", () => {
+    isDown = false;
+    slider.classList.add("scroll-smooth");
+  });
 
-slider.addEventListener("mousemove", (index) => {
-  if (!mouseP) return;
-  index.preventDefault();
-  const x = e.pageX - slider.offsetLeft;
-  const slide = (x - startX) * 1.5;
-  slider.scrollLeft = scrollLeft - slide;
-});
-initDropdowns();
+  slider.addEventListener("mouseleave", () => {
+    isDown = false;
+    slider.classList.add("scroll-smooth");
+  });
+
+  slider.addEventListener("mousemove", (i) => {
+    if (!isDown) return;
+    i.preventDefault();
+    slider.scrollLeft -= i.movementX * 1.5;
+  });
+}
+
+const dropButton = document.getElementById("dropdownButton");
+const dropElement = document.getElementById("dropdown");
+
+if (dropButton && dropElement) {
+  dropButton.addEventListener("click", (i) => {
+    i.preventDefault();
+    dropElement.classList.toggle("hidden");
+  });
+}

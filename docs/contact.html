@@ -13,13 +13,13 @@
     />
     <link rel="stylesheet" href="assets/app.css" />
   </head>
-  <body class="min-h-screen font-serif bg-bg-grey max-lg:mx-4 lg:mx-16">
+  <body class="static min-h-screen font-serif bg-bg-grey max-lg:mx-4 lg:mx-16">
     <header
       class="flex items-center justify-between w-full h-20 px-8 border rounded-full mt-2.5"
     >
       <div class="flex items-center gap-14">
         <div class="flex gap-3 items-center">
-          <button class="md:hidden">
+          <button id="dropdownButton" class="md:hidden" type="button">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="33"
@@ -33,6 +33,41 @@
               />
             </svg>
           </button>
+          <div
+            id="dropdown"
+            class="absolute top-20 left-1 hidden bg-bg-header-white text-text rounded-2xl shadow-lg w-44"
+          >
+            <ul class="p-2 text-sm text-body font-medium">
+              <li>
+                <a
+                  href="./index.html"
+                  class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./how-it-works.html"
+                  class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                  >Furniture</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./process.html"
+                  class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                  >Shop</a
+                >
+              </li>
+              <li>
+                <a
+                  href="./contact.html"
+                  class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
           <h2 class="font-bold">Morrow</h2>
         </div>
         <nav class="md:flex gap-6 hidden">
@@ -50,7 +85,6 @@
       >
         Download App
       </a>
-      </div>
     </header>
     <main>
       <div class="grid grid-cols-1 md:grid-cols-2 mt-8 items-center">
@@ -268,5 +302,6 @@
         </div>
       </div>
     </main>
+    <script src="./js/animations.js"></script>
   </body>
 </html>
