@@ -3,14 +3,110 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Research &amp; Process — Inclusive Typography</title>
+    <title>Process &amp; Mood Board — Morrow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Hanken+Grotesk:wght@500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./assets/app.css" />
   </head>
-  <body class="bg-paper text-ink antialiased">
-    <main class="mx-auto px-4 py-12 sm:px-8">
-      <!-- Single prose wrapper with 3 modifiers -->
+  <body
+    class="static min-h-screen font-serif bg-bg-grey text-text antialiased max-lg:mx-4 lg:mx-16"
+  >
+    <!-- Skip Link -->
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Shared Header -->
+    <header
+      class="flex items-center justify-between w-full h-20 px-8 border rounded-full mt-2.5"
+    >
+      <div class="flex items-center gap-14">
+        <div class="flex gap-3 items-center">
+          <button
+            id="dropdownButton"
+            class="md:hidden"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="dropdown"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="33"
+              height="23"
+              viewBox="0 0 33 23"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M0.70997 7.00064e-05C0.617211 -0.00124183 0.525117 0.0158948 0.43904 0.0504844C0.352962 0.085074 0.274617 0.136427 0.208558 0.201558C0.1425 0.266689 0.0900442 0.3443 0.0542408 0.42988C0.0184374 0.51546 0 0.607302 0 0.70007C0 0.792838 0.0184374 0.88468 0.0542408 0.97026C0.0900442 1.05584 0.1425 1.13345 0.208558 1.19858C0.274617 1.26371 0.352962 1.31507 0.43904 1.34966C0.525117 1.38425 0.617211 1.40138 0.70997 1.40007H31.51C31.6027 1.40138 31.6948 1.38425 31.7809 1.34966C31.867 1.31507 31.9453 1.26371 32.0114 1.19858C32.0774 1.13345 32.1299 1.05584 32.1657 0.97026C32.2015 0.88468 32.2199 0.792838 32.2199 0.70007C32.2199 0.607302 32.2015 0.51546 32.1657 0.42988C32.1299 0.3443 32.0774 0.266689 32.0114 0.201558C31.9453 0.136427 31.867 0.085074 31.7809 0.0504844C31.6948 0.0158948 31.6027 -0.00124183 31.51 7.00064e-05H0.70997ZM0.70997 10.5001C0.617211 10.4988 0.525117 10.5159 0.43904 10.5505C0.352962 10.5851 0.274617 10.6364 0.208558 10.7016C0.1425 10.7667 0.0900442 10.8443 0.0542408 10.9299C0.0184374 11.0155 0 11.1073 0 11.2001C0 11.2928 0.0184374 11.3847 0.0542408 11.4703C0.0900442 11.5558 0.1425 11.6335 0.208558 11.6986C0.274617 11.7637 0.352962 11.8151 0.43904 11.8497C0.525117 11.8842 0.617211 11.9014 0.70997 11.9001H31.51C31.6027 11.9014 31.6948 11.8842 31.7809 11.8497C31.867 11.8151 31.9453 11.7637 32.0114 11.6986C32.0774 11.6335 32.1299 11.5558 32.1657 11.4703C32.2015 11.3847 32.2199 11.2928 32.2199 11.2001C32.2199 11.1073 32.2015 11.0155 32.1657 10.9299C32.1299 10.8443 32.0774 10.7667 32.0114 10.7016C31.9453 10.6364 31.867 10.5851 31.7809 10.5505C31.6948 10.5159 31.6027 10.4988 31.51 10.5001H0.70997ZM0.70997 21.0001C0.617211 20.9988 0.525117 21.0159 0.43904 21.0505C0.352962 21.0851 0.274617 21.1364 0.208558 21.2016C0.1425 21.2667 0.0900442 21.3443 0.0542408 21.4299C0.0184374 21.5155 0 21.6073 0 21.7001C0 21.7928 0.0184374 21.8847 0.0542408 21.9703C0.0900442 22.0558 0.1425 22.1334 0.208558 22.1986C0.274617 22.2637 0.352962 22.3151 0.43904 22.3497C0.525117 22.3842 0.617211 22.4014 0.70997 22.4001H31.51C31.6027 22.4014 31.6948 22.3842 31.7809 22.3497C31.867 22.3151 31.9453 22.2637 32.0114 22.1986C32.0774 22.1334 32.1299 22.0558 32.1657 21.9703C32.2015 21.8847 32.2199 21.7928 32.2199 21.7001C32.2199 21.6073 32.2015 21.5155 32.1657 21.4299C32.1299 21.3443 32.0774 21.2667 32.0114 21.2016C31.9453 21.1364 31.867 21.0851 31.7809 21.0505C31.6948 21.0159 31.6027 20.9988 31.51 21.0001H0.70997Z"
+                fill="currentColor"
+              />
+            </svg>
+          </button>
+          <div
+            id="dropdown"
+            class="absolute top-20 left-1 hidden bg-bg-header-white text-text rounded-2xl shadow-lg w-44"
+          >
+            <nav aria-label="Mobile">
+              <ul class="p-2 text-sm text-body font-medium">
+                <li>
+                  <a
+                    href="./index.html"
+                    class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./how-it-works.html"
+                    class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                    >Furniture</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./process.html"
+                    class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                    >Shop</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./contact.html"
+                    class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <h2 class="font-bold">Morrow</h2>
+        </div>
+        <nav aria-label="Primary" class="md:flex gap-6 hidden">
+          <a href="./index.html">Home</a>
+          <a href="./how-it-works.html">Furniture</a>
+          <a href="./process.html" class="font-semibold text-bg-header-blue"
+            >Shop</a
+          >
+          <a href="./contact.html">Contact</a>
+        </nav>
+      </div>
+      <a
+        href="./index.html#download"
+        class="px-2 md:px-10 py-2 text-white bg-button-orange rounded-lg hover:bg-amber-700"
+      >
+        Download App
+      </a>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main" class="mx-auto px-4 py-12 sm:px-8">
+      <!-- Single prose wrapper with modifiers -->
       <article
-        class="prose mx-auto prose-lg prose-headings:font-display prose-headings:font-extrabold prose-headings:text-ink prose-p:text-ink prose-li:text-ink prose-strong:text-ink prose-a:text-link prose-blockquote:text-ink"
+        class="prose mx-auto prose-lg prose-headings:font-petrona prose-headings:font-extrabold prose-headings:text-text prose-p:text-text prose-li:text-text prose-strong:text-text prose-a:text-bg-header-blue prose-blockquote:text-text"
       >
         <h1>Room-by-Room Moodboards</h1>
 
@@ -25,13 +121,104 @@
           against your floor plan before ordering a single piece.
         </p>
 
-        <h2>This page: Measure One Article</h2>
         <p>
-          Paragraph formats: 288px wide (160px and 128px high) at a resolution
-          of 320px; 393.333px wide (96px high) at 425px; and 630.698px wide
-          (height 64px) at 768px and more.
+          <a
+            href="https://www.figma.com/board/YOUR_UX_CASE_STUDY_LINK"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Open the UX Case Study Board</a
+          >
         </p>
+
+        <h2>Online Mood Board</h2>
+        <p>
+          Comparing the light and dark mode Figma frames across MacBook Air
+          desktop layouts and iPhone mobile layouts.
+        </p>
+
+        <figure>
+          <img
+            src="./images/moodboard-light.jpg"
+            alt="Morrow light mode Figma screens showing MacBook Air desktop and iPhone mobile layouts for Home and Contact pages"
+            class="w-full rounded-xl"
+          />
+          <figcaption>
+            Light mode exploration — MacBook Air desktop frames paired with
+            stacked iPhone mobile views for Home and Contact.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="./images/moodboard-dark.jpg"
+            alt="Morrow dark mode Figma screens showing MacBook Air desktop and iPhone mobile layouts for Home and Contact pages"
+            class="w-full rounded-xl"
+          />
+          <figcaption>
+            Dark mode exploration — deep slate surfaces with high-contrast white
+            typography and orange call-to-action accents.
+          </figcaption>
+        </figure>
+
+        <h2>How the Design Changed</h2>
+        <ul>
+          <li>
+            <strong>Light &amp; Dark Theme Tokens:</strong> Early frames used
+            hard-coded hex values. Moving to CSS custom properties inside
+            <code>@theme</code> and <code>[data-theme="dark"]</code> kept
+            contrast consistent across both themes.
+          </li>
+          <li>
+            <strong>Responsive Grids &amp; Landmarks:</strong> Desktop layouts
+            use multi-column grids while mobile screens stack cleanly. Footer
+            columns moved out of <code>&lt;main&gt;</code> into a dedicated
+            <code>&lt;footer&gt;</code> landmark.
+          </li>
+          <li>
+            <strong>Keyboard &amp; Focus Accessibility:</strong> Replaced
+            per-element focus utilities with a single global
+            <code>:focus-visible</code> rule, added a skip link at the top of
+            every page, and labelled each <code>&lt;nav&gt;</code> landmark.
+          </li>
+        </ul>
       </article>
     </main>
+
+    <!-- Shared Footer -->
+    <footer class="mt-10 md:mt-20 pb-8">
+      <section
+        class="grid grid-cols-2 md:grid-cols-[2fr_1fr_1fr] gap-8 md:gap-12 items-start"
+      >
+        <div class="col-span-2 md:col-span-1 flex flex-col gap-3">
+          <h2>Morrow</h2>
+          <p class="max-w-sm text-text-grey">
+            Discover sculptural furniture design to bring warmth and calm
+            spaces.
+          </p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <h2>Company</h2>
+          <ul class="flex flex-col gap-2">
+            <li class="mid">Design Philosophy</li>
+            <li class="mid">Sustainability &amp; Craft</li>
+            <li class="mid">Architect &amp; Trade Program</li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-3">
+          <h2>Support</h2>
+          <ul class="flex flex-col gap-2">
+            <li class="mid">Download iOS &amp; Android</li>
+            <li class="mid">Delivery &amp; Assembly</li>
+            <li class="mid">Order Fabric Swatches</li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <p class="text-text-grey justify-self-center mt-16.75">
+          © 2026 Morrow Furniture. All rights reserved.
+        </p>
+      </section>
+    </footer>
+    <script src="./js/animations.js"></script>
   </body>
 </html>

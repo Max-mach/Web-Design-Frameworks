@@ -12,8 +12,21 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/app.css" />
+    <link rel="stylesheet" href="./styles/app.css" />
+    <script>
+      // Set the theme before the page is painted, so there is no flash.
+      // Light is the default. If localStorage is blocked, stay light.
+      try {
+        var saved = localStorage.getItem("theme");
+        document.documentElement.dataset.theme =
+          saved === "dark" ? "dark" : "light";
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
   </head>
   <body class="static min-h-screen font-serif bg-bg-grey max-lg:mx-4 lg:mx-16">
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header
       class="flex items-center justify-between w-full h-20 px-8 border rounded-full mt-2.5"
     >
@@ -81,12 +94,12 @@
       </div>
       <a
         href=""
-        class="px-2 md:px-10 py-2 text-white bg-button-orange rounded-lg hover:bg-amber-700"
+        class="px-2 md:px-9 py-2 text-white bg-button-orange rounded-lg hover:bg-button-hover"
       >
         Download App
       </a>
     </header>
-    <main>
+    <main id="main">
       <div class="grid grid-cols-1 md:grid-cols-2 mt-8 items-center">
         <div class="w-88 flex flex-col gap-y-33 md:ml-17.75">
           <div class="">

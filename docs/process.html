@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home - My App</title>
-    <link rel="stylesheet" href="./style.css" />
+    <title>Process Mood Board</title>
+    <link rel="stylesheet" href="./styles/app.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,28 +12,230 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/app.css" />
-    <!-- update to your compiled css link if starter uses tailwind/vite -->
+    <script>
+      // Set the theme before the page is painted, so there is no flash.
+      // Light is the default. If localStorage is blocked, stay light.
+      try {
+        var saved = localStorage.getItem("theme");
+        document.documentElement.dataset.theme =
+          saved === "dark" ? "dark" : "light";
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
   </head>
-  <body class="min-h-screen font-serif">
-    <!-- Shared Header -->
-    <header>
-      <h1 class="text-display font-bold">My App</h1>
-      <nav class="flex gap-2">
-        <a href="./index.html" class="font-semibold">Home</a>
-        <a href="./how-it-works.html">How It Works</a>
-        <a href="./process.html">Process</a>
-      </nav>
+  <body class="static min-h-screen font-serif bg-bg-grey max-lg:mx-4 lg:mx-16">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header
+      class="flex items-center justify-between w-full h-20 px-8 border rounded-full mt-2.5"
+    >
+      <div class="flex items-center gap-14">
+        <div class="flex gap-3 items-center">
+          <button
+            id="dropdownButton"
+            class="md:hidden"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="dropdown"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="33"
+              height="23"
+              viewBox="0 0 33 23"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M0.70997 7.00064e-05C0.617211 -0.00124183 0.525117 0.0158948 0.43904 0.0504844C0.352962 0.085074 0.274617 0.136427 0.208558 0.201558C0.1425 0.266689 0.0900442 0.3443 0.0542408 0.42988C0.0184374 0.51546 0 0.607302 0 0.70007C0 0.792838 0.0184374 0.88468 0.0542408 0.97026C0.0900442 1.05584 0.1425 1.13345 0.208558 1.19858C0.274617 1.26371 0.352962 1.31507 0.43904 1.34966C0.525117 1.38425 0.617211 1.40138 0.70997 1.40007H31.51C31.6027 1.40138 31.6948 1.38425 31.7809 1.34966C31.867 1.31507 31.9453 1.26371 32.0114 1.19858C32.0774 1.13345 32.1299 1.05584 32.1657 0.97026C32.2015 0.88468 32.2199 0.792838 32.2199 0.70007C32.2199 0.607302 32.2015 0.51546 32.1657 0.42988C32.1299 0.3443 32.0774 0.266689 32.0114 0.201558C31.9453 0.136427 31.867 0.085074 31.7809 0.0504844C31.6948 0.0158948 31.6027 -0.00124183 31.51 7.00064e-05H0.70997ZM0.70997 10.5001C0.617211 10.4988 0.525117 10.5159 0.43904 10.5505C0.352962 10.5851 0.274617 10.6364 0.208558 10.7016C0.1425 10.7667 0.0900442 10.8443 0.0542408 10.9299C0.0184374 11.0155 0 11.1073 0 11.2001C0 11.2928 0.0184374 11.3847 0.0542408 11.4703C0.0900442 11.5558 0.1425 11.6335 0.208558 11.6986C0.274617 11.7637 0.352962 11.8151 0.43904 11.8497C0.525117 11.8842 0.617211 11.9014 0.70997 11.9001H31.51C31.6027 11.9014 31.6948 11.8842 31.7809 11.8497C31.867 11.8151 31.9453 11.7637 32.0114 11.6986C32.0774 11.6335 32.1299 11.5558 32.1657 11.4703C32.2015 11.3847 32.2199 11.2928 32.2199 11.2001C32.2199 11.1073 32.2015 11.0155 32.1657 10.9299C32.1299 10.8443 32.0774 10.7667 32.0114 10.7016C31.9453 10.6364 31.867 10.5851 31.7809 10.5505C31.6948 10.5159 31.6027 10.4988 31.51 10.5001H0.70997ZM0.70997 21.0001C0.617211 20.9988 0.525117 21.0159 0.43904 21.0505C0.352962 21.0851 0.274617 21.1364 0.208558 21.2016C0.1425 21.2667 0.0900442 21.3443 0.0542408 21.4299C0.0184374 21.5155 0 21.6073 0 21.7001C0 21.7928 0.0184374 21.8847 0.0542408 21.9703C0.0900442 22.0558 0.1425 22.1334 0.208558 22.1986C0.274617 22.2637 0.352962 22.3151 0.43904 22.3497C0.525117 22.3842 0.617211 22.4014 0.70997 22.4001H31.51C31.6027 22.4014 31.6948 22.3842 31.7809 22.3497C31.867 22.3151 31.9453 22.2637 32.0114 22.1986C32.0774 22.1334 32.1299 22.0558 32.1657 21.9703C32.2015 21.8847 32.2199 21.7928 32.2199 21.7001C32.2199 21.6073 32.2015 21.5155 32.1657 21.4299C32.1299 21.3443 32.0774 21.2667 32.0114 21.2016C31.9453 21.1364 31.867 21.0851 31.7809 21.0505C31.6948 21.0159 31.6027 20.9988 31.51 21.0001H0.70997Z"
+                fill="black"
+              />
+            </svg>
+          </button>
+          <div
+            id="dropdown"
+            class="absolute top-20 left-1 hidden bg-bg-header-white text-text rounded-2xl shadow-lg w-44"
+          >
+            <nav aria-label="Mobile">
+              <ul class="p-2 text-sm text-body font-medium">
+                <li>
+                  <a
+                    href="./index.html"
+                    class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./how-it-works.html"
+                    class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                    >Furniture</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./process.html"
+                    class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                    >Shop</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="./contact.html"
+                    class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <h2 class="font-bold">Morrow</h2>
+        </div>
+        <nav aria-label="Primary" class="md:flex gap-6 hidden">
+          <a href="./index.html">Home</a>
+          <a href="./how-it-works.html">Furniture</a>
+          <a href="./process.html" class="font-semibold text-bg-header-blue"
+            >Shop</a
+          >
+          <a href="./contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="flex gap-4">
+        <button
+          type="button"
+          data-theme-toggle
+          aria-pressed="false"
+          class="btn border p-2 rounded-2xl"
+        >
+          Dark mode
+        </button>
+        <a
+          href="download"
+          class="px-2 md:px-9 py-2 text-white bg-button-orange rounded-lg hover:bg-button-hover"
+        >
+          Download App
+        </a>
+      </div>
     </header>
 
-    <!-- Main Content -->
-    <main class="p-6">
-      <h1 class="text-step-h2 xs:text-step-h1 font-bold">Process</h1>
-      <p class="hidden sm:max-lg:block mt-4 p-3">Visible</p>
-    </main>
+    <main id="main">
+      <section
+        class="w-full bg-bg-header-blue text-text-white mt-3 rounded-2xl p-8 md:p-14 flex flex-col gap-5"
+      >
+        <p class="font-petrona mid">Process Mood Board</p>
+        <h1>How Morrow Evolved</h1>
+        <p class="max-w-2xl text-text-botom-grey">
+          This page holds our online mood board and documents how the Morrow
+          interface changed from early layout exploration to accessible light
+          and dark themes across desktop and mobile.
+        </p>
+        <div class="pt-2">
+          <a
+            href="https://www.figma.com/design/J84OWnovuHN1xCmHOZOlUF/Session-3?node-id=0-1&t=ZUqyRQcLVXaO9ExU-1"
+            class="inline-flex items-center px-9 py-3 bg-button-orange text-text-white rounded-xl font-semibold hover:bg-button-hover"
+          >
+            Open UX Case Study Board
+          </a>
+        </div>
+      </section>
 
-    <!-- Shared Footer -->
-    <footer>
-      <p>Footer content</p>
+      <section class="mt-12 md:mt-20">
+        <div class="mb-8 flex flex-col gap-2">
+          <h2>Online Mood Board</h2>
+          <p class="max-w-2xl text-text-grey">
+            Comparing the light and dark mode frames side by side across MacBook
+            Air desktop layouts.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+          <div class="bg-bg-white rounded-2xl p-4 flex flex-col gap-3">
+            <img
+              src="./images/image_white.jpeg"
+              alt="Light mode exploration — MacBook Air desktop frames"
+              class="w-full rounded-xl"
+            />
+            <div class="mid text-text-grey">
+              Light mode exploration — MacBook Air desktop frames
+            </div>
+          </div>
+          <div class="bg-bg-white rounded-2xl p-4 flex flex-col gap-3">
+            <img
+              src="./images/image_black.jpeg"
+              alt="Dark mode exploration — MacBook Air desktop frames"
+              class="rounded-xl"
+            />
+            <div class="mid text-text-grey">
+              Dark mode exploration — MacBook Air desktop frames
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mt-12 md:mt-20">
+        <h2 class="mb-8">Key Design Changes</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-bg-white rounded-2xl p-6 flex flex-col gap-2">
+            <h3>Light Dark Theme Tokens</h3>
+            <p class="mid text-text-grey">
+              Early frames used hard-coded hex values. Moving to CSS custom
+              properties inside @theme and [data-theme="dark"] allowed
+              consistent contrast across both light and dark screens.
+            </p>
+          </div>
+          <div class="bg-bg-white rounded-2xl p-6 flex flex-col gap-2">
+            <h3>2. Responsive Grids Landmarks</h3>
+            <p class="mid text-text-grey">
+              Desktop layouts use multi-column grids while mobile screens stack
+              into single columns. Footer columns were moved out of main into a
+              proper footer landmark.
+            </p>
+          </div>
+          <div class="bg-bg-white rounded-2xl p-6 flex flex-col gap-2">
+            <h3>3. Keyboard Focus Accessibility</h3>
+            <p class="mid text-text-grey">
+              Replaced per-element focus utilities with a single global
+              :focus-visible rule, added a skip link at the top of every page,
+              and labelled each nav landmark.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="mt-10 md:mt-15 pb-8">
+      <section
+        class="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12 items-start"
+      >
+        <div class="flex flex-col gap-3">
+          <h2>Morrow</h2>
+          <p class="text-text-grey">
+            Discover sculptural furniture design to bring warmth and calm
+            spaces.
+          </p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <h2>Company</h2>
+          <ul class="flex flex-col gap-2">
+            <li class="mid">Design Philosophy</li>
+            <li class="mid">Sustainability Craft</li>
+            <li class="mid">Architect Trade Program</li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-3">
+          <h2>Support</h2>
+          <ul class="flex flex-col gap-2">
+            <li class="mid">Download iOS Android</li>
+            <li class="mid">Delivery Assembly</li>
+            <li class="mid">Order Fabric Swatches</li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <p class="text-text-grey justify-self-center mt-16.75">
+          © 2026 Morrow Furniture. All rights reserved.
+        </p>
+      </section>
     </footer>
+    <script src="./js/animations.js"></script>
   </body>
 </html>
